@@ -13,6 +13,7 @@ Or install a single skill:
 ```bash
 npx skills add favylicious/skills --skill deslop-text
 npx skills add favylicious/skills --skill deslop-ui
+npx skills add favylicious/skills --skill git
 ```
 
 ## deslop-text
@@ -23,7 +24,12 @@ Rules for removing AI slop from written and UI copy: concise structure, plain li
 
 Rules that remove AI slop from UI: less text, tighter UI copy, fewer borders, and better layout.
 
+## git
+
+Git conventions: focused commits, `<type>(<scope>): <description>` messages, pre-commit checks, and `gh` for GitHub operations.
+
 ## Attribution
 
 - [`deslop-ui`](skills/deslop-ui/SKILL.md) is based on Grant Evans' [`deslop-ui`](https://github.com/gwevans/skills) skill (MIT License; see [`skills/deslop-ui/LICENSE`](skills/deslop-ui/LICENSE)), extended with additional UI copy guidelines.
 - [`deslop-text`](skills/deslop-text/SKILL.md) adapts the text and copy rules from Grant Evans' [`deslop-ui`](https://github.com/gwevans/skills) skill (MIT License) alongside custom UI copy guidelines.
+- [`git`](skills/git/SKILL.md) is extracted from the Git section of [Hyperion's `AGENTS.md`](https://github.com/discord-hyperion/hyperion/blob/main/AGENTS.md#git).
