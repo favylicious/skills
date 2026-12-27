@@ -32,4 +32,3 @@ Git conventions: focused commits, `<type>(<scope>): <description>` messages, pre
 
 - [`deslop-ui`](skills/deslop-ui/SKILL.md) is based on Grant Evans' [`deslop-ui`](https://github.com/gwevans/skills) skill (MIT License; see [`skills/deslop-ui/LICENSE`](skills/deslop-ui/LICENSE)), extended with additional UI copy guidelines.
 - [`deslop-text`](skills/deslop-text/SKILL.md) adapts the text and copy rules from Grant Evans' [`deslop-ui`](https://github.com/gwevans/skills) skill (MIT License) alongside custom UI copy guidelines.
-- [`git`](skills/git/SKILL.md) is extracted from the Git section of [Hyperion's `AGENTS.md`](https://github.com/discord-hyperion/hyperion/blob/main/AGENTS.md#git).
