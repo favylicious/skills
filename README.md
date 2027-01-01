@@ -11,10 +11,15 @@ npx skills add favylicious/skills
 Or install a single skill:
 
 ```bash
+npx skills add favylicious/skills --skill aight-imma-sleep
 npx skills add favylicious/skills --skill deslop-text
 npx skills add favylicious/skills --skill deslop-ui
 npx skills add favylicious/skills --skill git
 ```
+
+## aight-imma-sleep
+
+Works through a project's open tickets overnight, one agent per ticket (T3 Code threads when available), then leaves a summary. Running it lets agents commit and merge without asking.
 
 ## deslop-text
 
